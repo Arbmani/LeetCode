@@ -9,7 +9,7 @@ A set x is a subset of a set y if all elements of x are also elements of y.
 */
 
 
-class Solution {
+class SolutionOnes_and_Zeros {
     public int findMaxForm(String[] strs, int m, int n) {
 
         int[][] dp = new int[m + 1][n + 1];
@@ -36,7 +36,7 @@ class Solution {
 
 public class Ones_and_Zeros{
     public static void main(String[] args) {
-        Solution s = new Solution();
+        SolutionOnes_and_Zeros s = new SolutionOnes_and_Zeros();
         String [] strs1 = {"10","0001","111001","1","0"};
         String [] strs2 = {"10","0","1"};
 

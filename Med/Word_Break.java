@@ -12,7 +12,7 @@ Note that the same word in the dictionary may be reused multiple times in the se
 
 */
 
-class Solution {
+class SolutionwordBreak {
 
     private Trei root = new Trei( false);
 
@@ -66,7 +66,7 @@ class Solution {
 }
 
 
-class Solution_slow {
+class Solution_slowwordBreak {
     public boolean wordBreak(String s, List<String> wordDict) {
 
         boolean[] dp = new boolean[s.length() + 1];
@@ -87,7 +87,7 @@ class Solution_slow {
 
 public class Word_Break{
     public static void main(String[] args) {
-        Solution s = new Solution();
+        SolutionwordBreak s = new SolutionwordBreak();
 
         List<String> wordDict1 = Arrays.asList("leet", "code");
         List<String> wordDict2 = Arrays.asList("apple","pen");
