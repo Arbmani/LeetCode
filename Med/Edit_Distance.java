@@ -14,7 +14,7 @@ You have the following three operations permitted on a word:
 
 */
 
-class Solution {
+class SolutionEdit_Distance {
     public int minDistance(String word1, String word2) {
         if (word1.length() < word2.length()){
             String temp = word1;
@@ -47,7 +47,7 @@ class Solution {
 
 public class Edit_Distance {
     public static void main(String[] args) {
-        Solution s = new Solution();
+        SolutionEdit_Distance s = new SolutionEdit_Distance();
 
         System.out.println("\nWant : 3\nWas  : " + s.minDistance("horse", "ros"));
         System.out.println("\nWant : 5\nWas  : " + s.minDistance("intention", "execution"));
