@@ -23,7 +23,7 @@ to node i such that nums[i] and nums[ans[i]] are coprime, or -1 if there is no s
 
 */
 
-class Solution {
+class SolutionTree_of_Coprimes {
     private List<List<Integer>> graph;
     private boolean[][] coprimes;
 
@@ -110,7 +110,7 @@ class Solution {
 
 public class Tree_of_Coprimes{
     public static void main(String[] args) {
-        Solution s = new Solution();
+        SolutionTree_of_Coprimes s = new SolutionTree_of_Coprimes();
         int [] nums1 = {2,3,3,2};
         int[][] edges1 = {{0,1}, {1,2}, {1,3}};
 

@@ -22,7 +22,7 @@ Return any solution if there is more than one solution and return an empty list 
 
 
 
-class Solution {
+class SolutionSort_Items_by_Group_Respecting_Dependencies {
     private List<Integer> topologicalSort(List<List<Integer>> graph, int[] indegree, List<Integer> nodes){
         
         Queue<Integer> que = new LinkedList<>();
@@ -101,7 +101,7 @@ public class Sort_Items_by_Group_Respecting_Dependencies{
 
         List<List<Integer>> beforeItems1 = new ArrayList<>(List.of(List.of(), List.of(6),List.of(5),List.of(6),List.of(3, 6), List.of(),List.of(),List.of()));
         List<List<Integer>> beforeItems2 = new ArrayList<>(List.of(List.of(), List.of(6),List.of(5),List.of(6),List.of(3), List.of(),List.of(4),List.of()));
-        Solution s = new Solution();
+        SolutionSort_Items_by_Group_Respecting_Dependencies s = new SolutionSort_Items_by_Group_Respecting_Dependencies();
         System.out.println("\nWant : [6,3,4,1,5,2,0,7]\nWas  : " + Arrays.toString(s.sortItems(8, 2, group1, beforeItems1)));
         System.out.println("\nWant : []\nWas  : " + Arrays.toString(s.sortItems(8, 2, group2, beforeItems2)));
     }
