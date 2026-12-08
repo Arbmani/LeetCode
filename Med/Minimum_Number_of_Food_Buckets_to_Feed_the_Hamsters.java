@@ -16,7 +16,7 @@ Return the minimum number of food buckets you should place at empty indices to f
 
 */
 
-class Solution {
+class SolutionMinimum_Number_of_Food_Buckets_to_Feed_the_Hamsters {
     public int minimumBuckets(String hamsters) {
         int ans = 0, n = hamsters.length();
         for (int i = 0; i < n; i++){
@@ -34,7 +34,7 @@ class Solution {
 
 public class Minimum_Number_of_Food_Buckets_to_Feed_the_Hamsters {
     public static void main(String[] args) {
-        Solution s = new Solution();
+        SolutionMinimum_Number_of_Food_Buckets_to_Feed_the_Hamsters s = new SolutionMinimum_Number_of_Food_Buckets_to_Feed_the_Hamsters();
 
         System.out.println("\nWant : 2\nWas  : " + s.minimumBuckets("H..H"));
         System.out.println("\nWant : 1\nWas  : " + s.minimumBuckets(".H.H."));
