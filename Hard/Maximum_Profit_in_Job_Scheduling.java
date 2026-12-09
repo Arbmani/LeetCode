@@ -17,7 +17,7 @@ to start another job that starts at time X.
 
 // Find the max profit at start time (i)
 
-class Solution {
+class SolutionMaximum_Profit_in_Job_Scheduling {
     public int jobScheduling(int[] startTime, int[] endTime, int[] profit) {
         int n = startTime.length;
 
@@ -60,7 +60,7 @@ class Solution {
 
 public class Maximum_Profit_in_Job_Scheduling {
     public static void main(String[] args) {
-        Solution s = new Solution();
+        SolutionMaximum_Profit_in_Job_Scheduling s = new SolutionMaximum_Profit_in_Job_Scheduling();
 
         int[] startTime1    = {1,2,3,3};
         int[] endTime1      = {3,4,5,6};
