@@ -17,7 +17,7 @@ Note: Consider the alphabet as circular, thus 'a' and 'z' are consecutive.
 
 */
 
-class Solution {
+class SolutionResulting_String_After_Adjacent_Removals {
 
     public boolean isPair(char a, char b){
         int diff = Math.abs(a - b);
@@ -40,7 +40,7 @@ class Solution {
 
 public class Resulting_String_After_Adjacent_Removals{
     public static void main(String[] args) {
-        Solution s = new Solution();
+        SolutionResulting_String_After_Adjacent_Removals s = new SolutionResulting_String_After_Adjacent_Removals();
         
         System.out.println("\nWant : c\nWas  : " + s.resultingString("abc"));
         System.out.println("\nWant : \nWas  : " + s.resultingString("adcb"));
