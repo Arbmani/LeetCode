@@ -11,6 +11,46 @@ Return true if it is possible to make s a subsequence of t; otherwise, return fa
 import java.util.*;
 
 class Solution {
+    public boolean canMakeSubsequence(String s, String t) {
+        HashMap<Character, Deque<Integer>> map = new HashMap<>();
+        for (int i = 0; i < t.length(); i++) map.computeIfAbsent(t.charAt(i), k -> new LinkedList<>()).addLast(i);
+
+        int on  = -1;
+        int off = -2; 
+        for (int i = 0; i < s.length(); i++){
+            char curr               = s.charAt(i);
+            Deque<Integer> deque    = map.get(s.charAt(i));
+
+            if (off != -2){
+
+                while(deque != null && !deque.isEmpty() && deque.peekFirst() <= off) deque.removeFirst();
+                if   (deque != null && deque.isEmpty()) map.remove(curr);
+                
+                if   (deque == null || deque.isEmpty()) off  = -2;
+                else                                    off  = deque.peekFirst();
+            }
+            if (on != -2 && on + 1 < t.length()){
+                if (off == -2) off = on + 1;
+                else           off = Math.min(on + 1, off);
+            }  
+
+            if (on != -2){
+                while(deque != null && !deque.isEmpty() && deque.peekFirst() <= on ) deque.removeFirst();
+                if   (deque != null && deque.isEmpty()) map.remove(curr);
+                
+                if   (deque == null || deque.isEmpty()) on   = -2;
+                else                                    on   = deque.peekFirst();
+             }
+
+
+            if (off == -2 && on == -2) return false;
+        }
+
+        return on != -2 || off != -2;
+    }
+}
+
+class Solution_SLOw {
     public int upperBound(List<Integer> list, int num){
         int left = 0;
         int right = list.size();
@@ -66,6 +106,8 @@ public class Subsequence_After_One_Replacement {
         
         System.out.println("\nWant : false\nWas  : " + s.canMakeSubsequence("kk", "k"));
         System.out.println("\nWant : true\nWas  : " + s.canMakeSubsequence("jj", "khj"));
+
+        System.out.println("\nWant : false\nWas  : " + s.canMakeSubsequence("mpp", "nrprro"));
 
 
     }
