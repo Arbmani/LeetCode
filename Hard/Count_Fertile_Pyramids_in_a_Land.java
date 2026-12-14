@@ -38,6 +38,37 @@ class Solution {
     public int counter(int [][] grid){
         int rows = grid.length, cols = grid[0].length;
         int ans = 0;
+        for (int row = 0; row < rows; row++){
+            int counter = 0;
+            for (int col = 0; col < cols; col++){
+                if (grid[row][col] == 1) counter++;
+                else                     counter = 0;
+                
+                if (counter > 2){
+                    if (row > 0 && grid[row - 1][col - 1] >= 1){
+
+                        int oldtris = Math.max(0, Math.min(grid[row - 1][col - 1] - 1, (counter - 3) / 2));
+                        ans += (1 + oldtris);
+                        grid[row][col] += 1 + oldtris;
+                    }
+                }
+            }
+        }
+        return ans;
+    }
+
+    public int countPyramids(int[][] grid) {
+        int [][] reversed = new int[grid.length][];
+        for (int i = 0; i < grid.length; i++) reversed[i] = grid[grid.length - 1 - i].clone();
+        return counter(grid) + counter(reversed);
+    }
+}
+
+class SolutionSLOWAF {
+
+    public int counter(int [][] grid){
+        int rows = grid.length, cols = grid[0].length;
+        int ans = 0;
         HashMap<Integer, Integer> OLDtriangles = new HashMap<>();
         for (int row = 0; row < rows; row++){
             HashMap<Integer, Integer>  NEWtriangles = new HashMap<>();
