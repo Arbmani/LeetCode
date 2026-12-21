@@ -10,7 +10,7 @@ Return true if it is possible to make s a subsequence of t; otherwise, return fa
 */
 import java.util.*;
 
-class Solution {
+class SolutionSubsequence_After_One_Replacement {
     public boolean canMakeSubsequence(String s, String t) {
         HashMap<Character, Deque<Integer>> map = new HashMap<>();
         for (int i = 0; i < t.length(); i++) map.computeIfAbsent(t.charAt(i), k -> new LinkedList<>()).addLast(i);
@@ -50,7 +50,7 @@ class Solution {
     }
 }
 
-class Solution_SLOw {
+class Solution_SLOwSolutionSubsequence_After_One_Replacement {
     public int upperBound(List<Integer> list, int num){
         int left = 0;
         int right = list.size();
@@ -97,7 +97,7 @@ class Solution_SLOw {
 
 public class Subsequence_After_One_Replacement {
     public static void main(String[] args) {
-        Solution s = new Solution();
+        SolutionSubsequence_After_One_Replacement s = new SolutionSubsequence_After_One_Replacement();
 
         System.out.println("\nWant : true\nWas  : " + s.canMakeSubsequence("cat", "chat"));
         System.out.println("\nWant : false\nWas  : " + s.canMakeSubsequence("plane", "apple"));

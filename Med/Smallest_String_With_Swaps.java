@@ -48,7 +48,7 @@ class UnionFind {
 }
 
 
-class Solution {
+class SolutionSmallest_String_With_Swaps {
     public String smallestStringWithSwaps(String s, List<List<Integer>> pairs) {
         int n           = s.length();
         UnionFind uf    = new UnionFind(n);
@@ -87,7 +87,7 @@ public class Smallest_String_With_Swaps{
         List<List<Integer>> pairs2 = new ArrayList<>(List.of(List.of(0,3), List.of(1,2), List.of(0,2)));
         List<List<Integer>> pairs3 = new ArrayList<>(List.of(List.of(0,1), List.of(1,2)));
 
-        Solution s = new Solution();
+        SolutionSmallest_String_With_Swaps s = new SolutionSmallest_String_With_Swaps();
 
         System.out.println("\nWant : bacd\nWas  : " + s.smallestStringWithSwaps("dcab", pairs1));
         System.out.println("\nWant : abcd\nWas  : " + s.smallestStringWithSwaps("dcab", pairs2));

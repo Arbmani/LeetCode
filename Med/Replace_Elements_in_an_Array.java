@@ -16,7 +16,7 @@ Return the array obtained after applying all the operations.
 
 */
 
-class Solution {
+class SolutionReplace_Elements_in_an_Array {
     public int[] arrayChange(int[] nums, int[][] operations) {
         HashMap<Integer, Integer> numToIndex = new HashMap<>();
         for (int i = 0; i < nums.length; i++) numToIndex.put(nums[i], i);
@@ -44,7 +44,7 @@ public class Replace_Elements_in_an_Array {
         int [][] operations1 = {{1, 3}, {4, 7}, {6, 1}};
         int [][] operations2 = {{1, 3}, {2, 1}, {3, 2}};
     
-        Solution s = new Solution();
+        SolutionReplace_Elements_in_an_Array s = new SolutionReplace_Elements_in_an_Array();
         System.out.println("\nWant : [3, 2, 7, 1]\nWas  : " + Arrays.toString(s.arrayChange(nums1, operations1)));
         System.out.println("\nWant : [2, 1]\nWas  : " + Arrays.toString(s.arrayChange(nums2, operations2)));
     
